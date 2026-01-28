@@ -1,0 +1,18 @@
+
+{
+  "name": "ChronosFlow 时间流",
+  "short_name": "ChronosFlow",
+  "description": "极简高效的15分钟网格时间管理工具",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#3b82f6",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3587/3587249.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

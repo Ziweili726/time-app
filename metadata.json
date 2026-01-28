@@ -1,0 +1,5 @@
+{
+  "name": "ChronosFlow - Daily Time Tracker",
+  "description": "A visual time-tracking application using 15-minute grids, hierarchical categories with color systems, and AI-powered productivity analysis.",
+  "requestFramePermissions": []
+}
